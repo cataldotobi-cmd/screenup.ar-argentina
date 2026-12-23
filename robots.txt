@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.screenup.com.ar/sitemap.xml
+Sitemap: https://screenup.ar/sitemap.xml

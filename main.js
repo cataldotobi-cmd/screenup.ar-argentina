@@ -297,7 +297,6 @@
     safe(initReveals, "reveals");
     safe(function () { initSlider(".resenas-track-wrap", ".resenas-dot", ".resena-card"); }, "resenasSlider");
     safe(function () { initSlider(".productos-track-wrap", ".productos-dot", ".producto-card"); }, "productosSlider");
-    safe(function () { initSlider(".extras-track-wrap", ".extras-dot", ".extra-card"); }, "extrasSlider");
     safe(initScrollAnimations, "scrollAnim");
     safe(initMagnetic, "magnetic");
   }
